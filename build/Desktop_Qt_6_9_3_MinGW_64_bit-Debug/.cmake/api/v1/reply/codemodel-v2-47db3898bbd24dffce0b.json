@@ -1,0 +1,79 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Debug-01ce3289c2939fe7faf7.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "Bike-Rental",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "Bike-Rental::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-Bike-Rental-Debug-b34b5430ff72a0a82166.json",
+					"name" : "Bike-Rental",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "Bike-Rental_autogen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-Bike-Rental_autogen-Debug-da5e27f745d932c52064.json",
+					"name" : "Bike-Rental_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "Bike-Rental_autogen_timestamp_deps::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-Bike-Rental_autogen_timestamp_deps-Debug-325a66c2e40967ee9ce1.json",
+					"name" : "Bike-Rental_autogen_timestamp_deps",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "D:/Dokumenty/Nauka/Studia/Zaoczne/semestr 2/Zaawansowane C++/Projekt/Bike-Rental/build/Desktop_Qt_6_9_3_MinGW_64_bit-Debug",
+		"source" : "D:/Dokumenty/Nauka/Studia/Zaoczne/semestr 2/Zaawansowane C++/Projekt/Bike-Rental"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 7
+	}
+}
