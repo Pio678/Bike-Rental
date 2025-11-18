@@ -113,6 +113,30 @@ build CMakeFiles/Bike-Rental.dir/customerview.cpp.obj: CXX_COMPILER__Bike-Rental
   OBJECT_DIR = CMakeFiles\Bike-Rental.dir
   OBJECT_FILE_DIR = CMakeFiles\Bike-Rental.dir
 
+build CMakeFiles/Bike-Rental.dir/customerauthwindow.cpp.obj: CXX_COMPILER__Bike-Rental_unscanned_Debug D$:/Dokumenty/Nauka/Studia/Zaoczne/semestr$ 2/Zaawansowane$ C++/Projekt/Bike-Rental/customerauthwindow.cpp || cmake_object_order_depends_target_Bike-Rental
+  DEFINES = -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NEEDS_QMAIN -DQT_SQL_LIB -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64
+  DEP_FILE = CMakeFiles\Bike-Rental.dir\customerauthwindow.cpp.obj.d
+  FLAGS = -DQT_QML_DEBUG -g -std=gnu++17 -fdiagnostics-color=always
+  INCLUDES = -I"D:/Dokumenty/Nauka/Studia/Zaoczne/semestr 2/Zaawansowane C++/Projekt/Bike-Rental/build/Desktop_Qt_6_9_3_MinGW_64_bit-Debug/Bike-Rental_autogen/include" -isystem D:/Programy/Qt/6.9.3/mingw_64/include/QtCore -isystem D:/Programy/Qt/6.9.3/mingw_64/include -isystem D:/Programy/Qt/6.9.3/mingw_64/mkspecs/win32-g++ -isystem D:/Programy/Qt/6.9.3/mingw_64/include/QtWidgets -isystem D:/Programy/Qt/6.9.3/mingw_64/include/QtGui -isystem D:/Programy/Qt/6.9.3/mingw_64/include/QtSql
+  OBJECT_DIR = CMakeFiles\Bike-Rental.dir
+  OBJECT_FILE_DIR = CMakeFiles\Bike-Rental.dir
+
+build CMakeFiles/Bike-Rental.dir/customer.cpp.obj: CXX_COMPILER__Bike-Rental_unscanned_Debug D$:/Dokumenty/Nauka/Studia/Zaoczne/semestr$ 2/Zaawansowane$ C++/Projekt/Bike-Rental/customer.cpp || cmake_object_order_depends_target_Bike-Rental
+  DEFINES = -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NEEDS_QMAIN -DQT_SQL_LIB -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64
+  DEP_FILE = CMakeFiles\Bike-Rental.dir\customer.cpp.obj.d
+  FLAGS = -DQT_QML_DEBUG -g -std=gnu++17 -fdiagnostics-color=always
+  INCLUDES = -I"D:/Dokumenty/Nauka/Studia/Zaoczne/semestr 2/Zaawansowane C++/Projekt/Bike-Rental/build/Desktop_Qt_6_9_3_MinGW_64_bit-Debug/Bike-Rental_autogen/include" -isystem D:/Programy/Qt/6.9.3/mingw_64/include/QtCore -isystem D:/Programy/Qt/6.9.3/mingw_64/include -isystem D:/Programy/Qt/6.9.3/mingw_64/mkspecs/win32-g++ -isystem D:/Programy/Qt/6.9.3/mingw_64/include/QtWidgets -isystem D:/Programy/Qt/6.9.3/mingw_64/include/QtGui -isystem D:/Programy/Qt/6.9.3/mingw_64/include/QtSql
+  OBJECT_DIR = CMakeFiles\Bike-Rental.dir
+  OBJECT_FILE_DIR = CMakeFiles\Bike-Rental.dir
+
+build CMakeFiles/Bike-Rental.dir/customercontroller.cpp.obj: CXX_COMPILER__Bike-Rental_unscanned_Debug D$:/Dokumenty/Nauka/Studia/Zaoczne/semestr$ 2/Zaawansowane$ C++/Projekt/Bike-Rental/customercontroller.cpp || cmake_object_order_depends_target_Bike-Rental
+  DEFINES = -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NEEDS_QMAIN -DQT_SQL_LIB -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64
+  DEP_FILE = CMakeFiles\Bike-Rental.dir\customercontroller.cpp.obj.d
+  FLAGS = -DQT_QML_DEBUG -g -std=gnu++17 -fdiagnostics-color=always
+  INCLUDES = -I"D:/Dokumenty/Nauka/Studia/Zaoczne/semestr 2/Zaawansowane C++/Projekt/Bike-Rental/build/Desktop_Qt_6_9_3_MinGW_64_bit-Debug/Bike-Rental_autogen/include" -isystem D:/Programy/Qt/6.9.3/mingw_64/include/QtCore -isystem D:/Programy/Qt/6.9.3/mingw_64/include -isystem D:/Programy/Qt/6.9.3/mingw_64/mkspecs/win32-g++ -isystem D:/Programy/Qt/6.9.3/mingw_64/include/QtWidgets -isystem D:/Programy/Qt/6.9.3/mingw_64/include/QtGui -isystem D:/Programy/Qt/6.9.3/mingw_64/include/QtSql
+  OBJECT_DIR = CMakeFiles\Bike-Rental.dir
+  OBJECT_FILE_DIR = CMakeFiles\Bike-Rental.dir
+
 
 # =============================================================================
 # Link build statements for EXECUTABLE target Bike-Rental
@@ -121,7 +145,7 @@ build CMakeFiles/Bike-Rental.dir/customerview.cpp.obj: CXX_COMPILER__Bike-Rental
 #############################################
 # Link the executable Bike-Rental.exe
 
-build Bike-Rental.exe: CXX_EXECUTABLE_LINKER__Bike-Rental_Debug CMakeFiles/Bike-Rental.dir/Bike-Rental_autogen/mocs_compilation.cpp.obj CMakeFiles/Bike-Rental.dir/main.cpp.obj CMakeFiles/Bike-Rental.dir/mainwindow.cpp.obj CMakeFiles/Bike-Rental.dir/bike.cpp.obj CMakeFiles/Bike-Rental.dir/bikecontroller.cpp.obj CMakeFiles/Bike-Rental.dir/adminview.cpp.obj CMakeFiles/Bike-Rental.dir/bikeeditwindow.cpp.obj CMakeFiles/Bike-Rental.dir/customerview.cpp.obj | D$:/Programy/Qt/6.9.3/mingw_64/lib/libQt6Widgets.a D$:/Programy/Qt/6.9.3/mingw_64/lib/libQt6Sql.a D$:/Programy/Qt/6.9.3/mingw_64/lib/libQt6Gui.a D$:/Programy/Qt/6.9.3/mingw_64/lib/libQt6Core.a D$:/Programy/Qt/6.9.3/mingw_64/lib/libQt6EntryPoint.a || Bike-Rental_autogen Bike-Rental_autogen_timestamp_deps
+build Bike-Rental.exe: CXX_EXECUTABLE_LINKER__Bike-Rental_Debug CMakeFiles/Bike-Rental.dir/Bike-Rental_autogen/mocs_compilation.cpp.obj CMakeFiles/Bike-Rental.dir/main.cpp.obj CMakeFiles/Bike-Rental.dir/mainwindow.cpp.obj CMakeFiles/Bike-Rental.dir/bike.cpp.obj CMakeFiles/Bike-Rental.dir/bikecontroller.cpp.obj CMakeFiles/Bike-Rental.dir/adminview.cpp.obj CMakeFiles/Bike-Rental.dir/bikeeditwindow.cpp.obj CMakeFiles/Bike-Rental.dir/customerview.cpp.obj CMakeFiles/Bike-Rental.dir/customerauthwindow.cpp.obj CMakeFiles/Bike-Rental.dir/customer.cpp.obj CMakeFiles/Bike-Rental.dir/customercontroller.cpp.obj | D$:/Programy/Qt/6.9.3/mingw_64/lib/libQt6Widgets.a D$:/Programy/Qt/6.9.3/mingw_64/lib/libQt6Sql.a D$:/Programy/Qt/6.9.3/mingw_64/lib/libQt6Gui.a D$:/Programy/Qt/6.9.3/mingw_64/lib/libQt6Core.a D$:/Programy/Qt/6.9.3/mingw_64/lib/libQt6EntryPoint.a || Bike-Rental_autogen Bike-Rental_autogen_timestamp_deps
   FLAGS = -DQT_QML_DEBUG -g
   LINK_FLAGS = -mwindows
   LINK_LIBRARIES = D:/Programy/Qt/6.9.3/mingw_64/lib/libQt6Widgets.a  D:/Programy/Qt/6.9.3/mingw_64/lib/libQt6Sql.a  D:/Programy/Qt/6.9.3/mingw_64/lib/libQt6Gui.a  -ld3d11  -ldxgi  -ldxguid  -ld3d12  D:/Programy/Qt/6.9.3/mingw_64/lib/libQt6Core.a  -lmpr  -luserenv  -lmingw32  D:/Programy/Qt/6.9.3/mingw_64/lib/libQt6EntryPoint.a  -lshell32  -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32
@@ -208,7 +232,7 @@ build Bike-Rental_autogen_timestamp_deps: phony
 #############################################
 # Utility command for Bike-Rental_autogen
 
-build Bike-Rental_autogen: phony CMakeFiles/Bike-Rental_autogen Bike-Rental_autogen/include/ui_mainwindow.h Bike-Rental_autogen/include/ui_adminview.h Bike-Rental_autogen/include/ui_bikeeditwindow.h Bike-Rental_autogen/include/ui_customerview.h Bike-Rental_autogen/timestamp Bike-Rental_autogen/mocs_compilation.cpp Bike-Rental_autogen_timestamp_deps
+build Bike-Rental_autogen: phony CMakeFiles/Bike-Rental_autogen Bike-Rental_autogen/include/ui_mainwindow.h Bike-Rental_autogen/include/ui_adminview.h Bike-Rental_autogen/include/ui_bikeeditwindow.h Bike-Rental_autogen/include/ui_customerview.h Bike-Rental_autogen/include/ui_customerauthwindow.h Bike-Rental_autogen/timestamp Bike-Rental_autogen/mocs_compilation.cpp Bike-Rental_autogen_timestamp_deps
 
 
 #############################################
@@ -225,7 +249,7 @@ build Bike-Rental_autogen/timestamp Bike-Rental_autogen/mocs_compilation.cpp | $
 #############################################
 # Phony custom command for CMakeFiles\Bike-Rental_autogen
 
-build CMakeFiles/Bike-Rental_autogen Bike-Rental_autogen/include/ui_mainwindow.h Bike-Rental_autogen/include/ui_adminview.h Bike-Rental_autogen/include/ui_bikeeditwindow.h Bike-Rental_autogen/include/ui_customerview.h | ${cmake_ninja_workdir}CMakeFiles/Bike-Rental_autogen ${cmake_ninja_workdir}Bike-Rental_autogen/include/ui_mainwindow.h ${cmake_ninja_workdir}Bike-Rental_autogen/include/ui_adminview.h ${cmake_ninja_workdir}Bike-Rental_autogen/include/ui_bikeeditwindow.h ${cmake_ninja_workdir}Bike-Rental_autogen/include/ui_customerview.h: phony Bike-Rental_autogen/timestamp || Bike-Rental_autogen_timestamp_deps
+build CMakeFiles/Bike-Rental_autogen Bike-Rental_autogen/include/ui_mainwindow.h Bike-Rental_autogen/include/ui_adminview.h Bike-Rental_autogen/include/ui_bikeeditwindow.h Bike-Rental_autogen/include/ui_customerview.h Bike-Rental_autogen/include/ui_customerauthwindow.h | ${cmake_ninja_workdir}CMakeFiles/Bike-Rental_autogen ${cmake_ninja_workdir}Bike-Rental_autogen/include/ui_mainwindow.h ${cmake_ninja_workdir}Bike-Rental_autogen/include/ui_adminview.h ${cmake_ninja_workdir}Bike-Rental_autogen/include/ui_bikeeditwindow.h ${cmake_ninja_workdir}Bike-Rental_autogen/include/ui_customerview.h ${cmake_ninja_workdir}Bike-Rental_autogen/include/ui_customerauthwindow.h: phony Bike-Rental_autogen/timestamp || Bike-Rental_autogen_timestamp_deps
 
 # =============================================================================
 # Target aliases.

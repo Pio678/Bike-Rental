@@ -39,13 +39,26 @@ template <> constexpr inline auto customerView::qt_create_metaobjectdata<qt_meta
     namespace QMC = QtMocConstants;
     QtMocHelpers::StringRefStorage qt_stringData {
         "customerView",
-        "on_LogInButton_clicked",
-        ""
+        "on_LogInBtn_clicked",
+        "",
+        "on_registerBtn_clicked",
+        "SetLoggedCustomer",
+        "Customer",
+        "newCustomer",
+        "on_LogOutBtn_clicked"
     };
 
     QtMocHelpers::UintData qt_methods {
-        // Slot 'on_LogInButton_clicked'
+        // Slot 'on_LogInBtn_clicked'
         QtMocHelpers::SlotData<void()>(1, 2, QMC::AccessPrivate, QMetaType::Void),
+        // Slot 'on_registerBtn_clicked'
+        QtMocHelpers::SlotData<void()>(3, 2, QMC::AccessPrivate, QMetaType::Void),
+        // Slot 'SetLoggedCustomer'
+        QtMocHelpers::SlotData<void(Customer)>(4, 2, QMC::AccessPrivate, QMetaType::Void, {{
+            { 0x80000000 | 5, 6 },
+        }}),
+        // Slot 'on_LogOutBtn_clicked'
+        QtMocHelpers::SlotData<void()>(7, 2, QMC::AccessPrivate, QMetaType::Void),
     };
     QtMocHelpers::UintData qt_properties {
     };
@@ -69,11 +82,25 @@ void customerView::qt_static_metacall(QObject *_o, QMetaObject::Call _c, int _id
     auto *_t = static_cast<customerView *>(_o);
     if (_c == QMetaObject::InvokeMetaMethod) {
         switch (_id) {
-        case 0: _t->on_LogInButton_clicked(); break;
+        case 0: _t->on_LogInBtn_clicked(); break;
+        case 1: _t->on_registerBtn_clicked(); break;
+        case 2: _t->SetLoggedCustomer((*reinterpret_cast< std::add_pointer_t<Customer>>(_a[1]))); break;
+        case 3: _t->on_LogOutBtn_clicked(); break;
         default: ;
         }
     }
-    (void)_a;
+    if (_c == QMetaObject::RegisterMethodArgumentMetaType) {
+        switch (_id) {
+        default: *reinterpret_cast<QMetaType *>(_a[0]) = QMetaType(); break;
+        case 2:
+            switch (*reinterpret_cast<int*>(_a[1])) {
+            default: *reinterpret_cast<QMetaType *>(_a[0]) = QMetaType(); break;
+            case 0:
+                *reinterpret_cast<QMetaType *>(_a[0]) = QMetaType::fromType< Customer >(); break;
+            }
+            break;
+        }
+    }
 }
 
 const QMetaObject *customerView::metaObject() const
@@ -95,14 +122,14 @@ int customerView::qt_metacall(QMetaObject::Call _c, int _id, void **_a)
     if (_id < 0)
         return _id;
     if (_c == QMetaObject::InvokeMetaMethod) {
-        if (_id < 1)
+        if (_id < 4)
             qt_static_metacall(this, _c, _id, _a);
-        _id -= 1;
+        _id -= 4;
     }
     if (_c == QMetaObject::RegisterMethodArgumentMetaType) {
-        if (_id < 1)
-            *reinterpret_cast<QMetaType *>(_a[0]) = QMetaType();
-        _id -= 1;
+        if (_id < 4)
+            qt_static_metacall(this, _c, _id, _a);
+        _id -= 4;
     }
     return _id;
 }

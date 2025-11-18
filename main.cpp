@@ -1,9 +1,14 @@
+
 #include "mainwindow.h"
 
 #include <QApplication>
 
 int main(int argc, char *argv[])
 {
+
+     qRegisterMetaType<Customer>("Customer");
+
+
     QApplication a(argc, argv);
     MainWindow w;
     w.show();

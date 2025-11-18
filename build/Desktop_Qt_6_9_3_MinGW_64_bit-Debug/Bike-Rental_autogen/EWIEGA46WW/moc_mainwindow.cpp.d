@@ -4,12 +4,16 @@ D:/Dokumenty/Nauka/Studia/Zaoczne/semestr\ 2/Zaawansowane\ C++/Projekt/Bike-Rent
   D:/Dokumenty/Nauka/Studia/Zaoczne/semestr\ 2/Zaawansowane\ C++/Projekt/Bike-Rental/bike.h \
   D:/Dokumenty/Nauka/Studia/Zaoczne/semestr\ 2/Zaawansowane\ C++/Projekt/Bike-Rental/bikecontroller.h \
   D:/Dokumenty/Nauka/Studia/Zaoczne/semestr\ 2/Zaawansowane\ C++/Projekt/Bike-Rental/bikeeditwindow.h \
+  D:/Dokumenty/Nauka/Studia/Zaoczne/semestr\ 2/Zaawansowane\ C++/Projekt/Bike-Rental/customer.h \
+  D:/Dokumenty/Nauka/Studia/Zaoczne/semestr\ 2/Zaawansowane\ C++/Projekt/Bike-Rental/customerauthwindow.h \
+  D:/Dokumenty/Nauka/Studia/Zaoczne/semestr\ 2/Zaawansowane\ C++/Projekt/Bike-Rental/customercontroller.h \
   D:/Dokumenty/Nauka/Studia/Zaoczne/semestr\ 2/Zaawansowane\ C++/Projekt/Bike-Rental/customerview.h \
   D:/Programy/Qt/6.9.3/mingw_64/include/QtCore/QDeadlineTimer \
   D:/Programy/Qt/6.9.3/mingw_64/include/QtCore/QDebug \
   D:/Programy/Qt/6.9.3/mingw_64/include/QtCore/QHash \
   D:/Programy/Qt/6.9.3/mingw_64/include/QtCore/QList \
   D:/Programy/Qt/6.9.3/mingw_64/include/QtCore/QMap \
+  D:/Programy/Qt/6.9.3/mingw_64/include/QtCore/QMetaType \
   D:/Programy/Qt/6.9.3/mingw_64/include/QtCore/QMutex \
   D:/Programy/Qt/6.9.3/mingw_64/include/QtCore/QObject \
   D:/Programy/Qt/6.9.3/mingw_64/include/QtCore/QString \

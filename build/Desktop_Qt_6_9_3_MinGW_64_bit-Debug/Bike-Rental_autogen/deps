@@ -14,6 +14,12 @@ Bike-Rental_autogen/timestamp: \
 	D:/Dokumenty/Nauka/Studia/Zaoczne/semestr\ 2/Zaawansowane\ C++/Projekt/Bike-Rental/build/Desktop_Qt_6_9_3_MinGW_64_bit-Debug/CMakeFiles/3.30.5/CMakeCXXCompiler.cmake \
 	D:/Dokumenty/Nauka/Studia/Zaoczne/semestr\ 2/Zaawansowane\ C++/Projekt/Bike-Rental/build/Desktop_Qt_6_9_3_MinGW_64_bit-Debug/CMakeFiles/3.30.5/CMakeRCCompiler.cmake \
 	D:/Dokumenty/Nauka/Studia/Zaoczne/semestr\ 2/Zaawansowane\ C++/Projekt/Bike-Rental/build/Desktop_Qt_6_9_3_MinGW_64_bit-Debug/CMakeFiles/3.30.5/CMakeSystem.cmake \
+	D:/Dokumenty/Nauka/Studia/Zaoczne/semestr\ 2/Zaawansowane\ C++/Projekt/Bike-Rental/customer.cpp \
+	D:/Dokumenty/Nauka/Studia/Zaoczne/semestr\ 2/Zaawansowane\ C++/Projekt/Bike-Rental/customer.h \
+	D:/Dokumenty/Nauka/Studia/Zaoczne/semestr\ 2/Zaawansowane\ C++/Projekt/Bike-Rental/customerauthwindow.cpp \
+	D:/Dokumenty/Nauka/Studia/Zaoczne/semestr\ 2/Zaawansowane\ C++/Projekt/Bike-Rental/customerauthwindow.h \
+	D:/Dokumenty/Nauka/Studia/Zaoczne/semestr\ 2/Zaawansowane\ C++/Projekt/Bike-Rental/customercontroller.cpp \
+	D:/Dokumenty/Nauka/Studia/Zaoczne/semestr\ 2/Zaawansowane\ C++/Projekt/Bike-Rental/customercontroller.h \
 	D:/Dokumenty/Nauka/Studia/Zaoczne/semestr\ 2/Zaawansowane\ C++/Projekt/Bike-Rental/customerview.cpp \
 	D:/Dokumenty/Nauka/Studia/Zaoczne/semestr\ 2/Zaawansowane\ C++/Projekt/Bike-Rental/customerview.h \
 	D:/Dokumenty/Nauka/Studia/Zaoczne/semestr\ 2/Zaawansowane\ C++/Projekt/Bike-Rental/main.cpp \
@@ -24,6 +30,7 @@ Bike-Rental_autogen/timestamp: \
 	D:/Programy/Qt/6.9.3/mingw_64/include/QtCore/QHash \
 	D:/Programy/Qt/6.9.3/mingw_64/include/QtCore/QList \
 	D:/Programy/Qt/6.9.3/mingw_64/include/QtCore/QMap \
+	D:/Programy/Qt/6.9.3/mingw_64/include/QtCore/QMetaType \
 	D:/Programy/Qt/6.9.3/mingw_64/include/QtCore/QMutex \
 	D:/Programy/Qt/6.9.3/mingw_64/include/QtCore/QObject \
 	D:/Programy/Qt/6.9.3/mingw_64/include/QtCore/QString \
@@ -969,6 +976,7 @@ Bike-Rental_autogen/timestamp: \
 	D:/Programy/Qt/Tools/mingw1310_64/x86_64-w64-mingw32/include/wctype.h \
 	D:/Dokumenty/Nauka/Studia/Zaoczne/semestr\ 2/Zaawansowane\ C++/Projekt/Bike-Rental/adminview.ui \
 	D:/Dokumenty/Nauka/Studia/Zaoczne/semestr\ 2/Zaawansowane\ C++/Projekt/Bike-Rental/bikeeditwindow.ui \
+	D:/Dokumenty/Nauka/Studia/Zaoczne/semestr\ 2/Zaawansowane\ C++/Projekt/Bike-Rental/customerauthwindow.ui \
 	D:/Dokumenty/Nauka/Studia/Zaoczne/semestr\ 2/Zaawansowane\ C++/Projekt/Bike-Rental/customerview.ui \
 	D:/Dokumenty/Nauka/Studia/Zaoczne/semestr\ 2/Zaawansowane\ C++/Projekt/Bike-Rental/mainwindow.ui \
 	D:/Programy/Qt/Tools/CMake_64/bin/cmake.exe

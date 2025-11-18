@@ -190,11 +190,13 @@ void  BikeEditWindow::setCurrBike(Bike newCurrBike){
     if(newCurrBike.getFrameNr()==""){
          ui->frameNrInput->setEnabled(true);
         this->clearAllInputs();
-        this->clearAllErrors();
+
 
     }else {
         ui->frameNrInput->setEnabled(false);
     }
+
+    this->clearAllErrors();
 }
 
 

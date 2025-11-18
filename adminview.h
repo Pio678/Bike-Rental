@@ -19,8 +19,6 @@ public:
 
 private slots:
 
-
-
     void on_addBikeBtn_clicked();
 
     void RefreshBikeList();

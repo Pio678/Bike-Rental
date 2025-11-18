@@ -134,10 +134,6 @@ void BikeController::DeleteBikeByFrameNr(const QString frameNr){
 
 void BikeController::AddBike(const Bike newBike){
 
-
-
-    \
-
     QSqlDatabase database = QSqlDatabase::addDatabase("QSQLITE");
 
     database.setDatabaseName("D:/database/Bike-Rental-DB.db");
@@ -171,8 +167,6 @@ void BikeController::AddBike(const Bike newBike){
     }
 
     CurrDB.close();
-
-
 
 }
 

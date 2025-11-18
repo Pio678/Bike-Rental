@@ -30,6 +30,9 @@ if(${QT_VERSION_MAJOR} GREATER_EQUAL 6)
         bikeeditwindow.h bikeeditwindow.cpp bikeeditwindow.ui
 
         customerview.h customerview.cpp customerview.ui
+        customerauthwindow.h customerauthwindow.cpp customerauthwindow.ui
+        customer.h customer.cpp
+        customercontroller.h customercontroller.cpp
 
 
 

@@ -13,7 +13,7 @@
   <property name="windowTitle">
    <string>Dialog</string>
   </property>
-  <widget class="QPushButton" name="pushButton">
+  <widget class="QPushButton" name="registerBtn">
    <property name="geometry">
     <rect>
      <x>40</x>
@@ -26,7 +26,7 @@
     <string>Utwórz Konto</string>
    </property>
   </widget>
-  <widget class="QLabel" name="UserName">
+  <widget class="QLabel" name="usernameLabel">
    <property name="geometry">
     <rect>
      <x>100</x>
@@ -44,7 +44,7 @@
     <string>Niezalogowany </string>
    </property>
   </widget>
-  <widget class="QPushButton" name="LogInButton">
+  <widget class="QPushButton" name="LogInBtn">
    <property name="geometry">
     <rect>
      <x>40</x>
@@ -75,7 +75,10 @@
     <string>Klient: </string>
    </property>
   </widget>
-  <widget class="QTableWidget" name="SignUpButton">
+  <widget class="QTableWidget" name="bikeTable">
+   <property name="enabled">
+    <bool>false</bool>
+   </property>
    <property name="geometry">
     <rect>
      <x>35</x>
@@ -151,6 +154,31 @@
    </property>
    <property name="alignment">
     <set>Qt::AlignmentFlag::AlignCenter</set>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="LogOutBtn">
+   <property name="enabled">
+    <bool>true</bool>
+   </property>
+   <property name="geometry">
+    <rect>
+     <x>310</x>
+     <y>80</y>
+     <width>261</width>
+     <height>29</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>Wyloguj</string>
+   </property>
+   <property name="iconSize">
+    <size>
+     <width>20</width>
+     <height>20</height>
+    </size>
+   </property>
+   <property name="autoDefault">
+    <bool>true</bool>
    </property>
   </widget>
  </widget>

@@ -489,6 +489,24 @@
 			null
 		],
 		[
+			"D:/Dokumenty/Nauka/Studia/Zaoczne/semestr 2/Zaawansowane C++/Projekt/Bike-Rental/customer.h",
+			"MU",
+			"EWIEGA46WW/moc_customer.cpp",
+			null
+		],
+		[
+			"D:/Dokumenty/Nauka/Studia/Zaoczne/semestr 2/Zaawansowane C++/Projekt/Bike-Rental/customerauthwindow.h",
+			"MU",
+			"EWIEGA46WW/moc_customerauthwindow.cpp",
+			null
+		],
+		[
+			"D:/Dokumenty/Nauka/Studia/Zaoczne/semestr 2/Zaawansowane C++/Projekt/Bike-Rental/customercontroller.h",
+			"MU",
+			"EWIEGA46WW/moc_customercontroller.cpp",
+			null
+		],
+		[
 			"D:/Dokumenty/Nauka/Studia/Zaoczne/semestr 2/Zaawansowane C++/Projekt/Bike-Rental/customerview.h",
 			"MU",
 			"EWIEGA46WW/moc_customerview.cpp",
@@ -591,6 +609,21 @@
 		],
 		[
 			"D:/Dokumenty/Nauka/Studia/Zaoczne/semestr 2/Zaawansowane C++/Projekt/Bike-Rental/bikeeditwindow.cpp",
+			"MU",
+			null
+		],
+		[
+			"D:/Dokumenty/Nauka/Studia/Zaoczne/semestr 2/Zaawansowane C++/Projekt/Bike-Rental/customer.cpp",
+			"MU",
+			null
+		],
+		[
+			"D:/Dokumenty/Nauka/Studia/Zaoczne/semestr 2/Zaawansowane C++/Projekt/Bike-Rental/customerauthwindow.cpp",
+			"MU",
+			null
+		],
+		[
+			"D:/Dokumenty/Nauka/Studia/Zaoczne/semestr 2/Zaawansowane C++/Projekt/Bike-Rental/customercontroller.cpp",
 			"MU",
 			null
 		],

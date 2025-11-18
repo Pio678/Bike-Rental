@@ -3,7 +3,12 @@
 
 #include <QDialog>
 
-//#include "customerauthwindow.h"
+#include "customerauthwindow.h"
+
+#include "customer.h"
+
+#include "bikecontroller.h"
+
 
 namespace Ui {
 class customerView;
@@ -17,13 +22,31 @@ public:
     explicit customerView(QWidget *parent = nullptr);
     ~customerView();
 
+    void DisplayAllBikes();
+
+
 private slots:
-    void on_LogInButton_clicked();
+
+
+
+    void on_LogInBtn_clicked();
+
+    void on_registerBtn_clicked();
+
+     void SetLoggedCustomer(Customer newCustomer);
+
+    void on_LogOutBtn_clicked();
+
 
 private:
     Ui::customerView *ui;
 
-   // CustomerAuthWindow authWindow;
+   customerAuthWindow* authWindow;
+
+    Customer LoggedCustomer;
+
+   BikeController bikeController;
+
 };
 
 #endif // CUSTOMERVIEW_H
