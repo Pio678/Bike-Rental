@@ -33,6 +33,12 @@ if(${QT_VERSION_MAJOR} GREATER_EQUAL 6)
         customerauthwindow.h customerauthwindow.cpp customerauthwindow.ui
         customer.h customer.cpp
         customercontroller.h customercontroller.cpp
+        reservation.h reservation.cpp
+        reservationcontroller.h reservationcontroller.cpp
+        reservationview.h reservationview.cpp reservationview.ui
+
+
+
 
 
 

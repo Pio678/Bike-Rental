@@ -4,9 +4,13 @@
 customerView::customerView(QWidget *parent)
     : QDialog(parent),
     ui(new Ui::customerView),
-    authWindow(new customerAuthWindow(this))
+    authWindow(new customerAuthWindow(this)),
+    reservationWindow(new reservationView(this))
 {
     ui->setupUi(this);
+
+    //wyłącza możliwość edycji dla komórek tabeli
+    ui->bikeTable->setEditTriggers(QAbstractItemView::NoEditTriggers);
 
      QObject::connect(authWindow, &customerAuthWindow::userLoggedIn,this, &customerView::SetLoggedCustomer);
 
@@ -109,8 +113,14 @@ void  customerView::DisplayAllBikes(){
 
         QObject::connect(removeBtn, &QPushButton::clicked, [=]() {
 
-            bikeController.DeleteBikeByFrameNr(currBikeFrameNr);
-            this->DisplayAllBikes();
+            this->reservationWindow->resetWindow();
+
+            this->reservationWindow->setBike(currBike);
+            this->reservationWindow->setCustomer(this->LoggedCustomer);
+
+            this->reservationWindow->DisplayReservations();
+            this->reservationWindow->show();
+
 
         });
 

@@ -4,3 +4,4 @@
 #include "EWIEGA46WW/moc_customerauthwindow.cpp"
 #include "EWIEGA46WW/moc_customerview.cpp"
 #include "EWIEGA46WW/moc_mainwindow.cpp"
+#include "EWIEGA46WW/moc_reservationview.cpp"

@@ -5,6 +5,9 @@ D:/Dokumenty/Nauka/Studia/Zaoczne/semestr\ 2/Zaawansowane\ C++/Projekt/Bike-Rent
   D:/Dokumenty/Nauka/Studia/Zaoczne/semestr\ 2/Zaawansowane\ C++/Projekt/Bike-Rental/customer.h \
   D:/Dokumenty/Nauka/Studia/Zaoczne/semestr\ 2/Zaawansowane\ C++/Projekt/Bike-Rental/customerauthwindow.h \
   D:/Dokumenty/Nauka/Studia/Zaoczne/semestr\ 2/Zaawansowane\ C++/Projekt/Bike-Rental/customercontroller.h \
+  D:/Dokumenty/Nauka/Studia/Zaoczne/semestr\ 2/Zaawansowane\ C++/Projekt/Bike-Rental/reservation.h \
+  D:/Dokumenty/Nauka/Studia/Zaoczne/semestr\ 2/Zaawansowane\ C++/Projekt/Bike-Rental/reservationcontroller.h \
+  D:/Dokumenty/Nauka/Studia/Zaoczne/semestr\ 2/Zaawansowane\ C++/Projekt/Bike-Rental/reservationview.h \
   D:/Programy/Qt/6.9.3/mingw_64/include/QtCore/QDeadlineTimer \
   D:/Programy/Qt/6.9.3/mingw_64/include/QtCore/QDebug \
   D:/Programy/Qt/6.9.3/mingw_64/include/QtCore/QHash \
@@ -288,6 +291,7 @@ D:/Dokumenty/Nauka/Studia/Zaoczne/semestr\ 2/Zaawansowane\ C++/Projekt/Bike-Rent
   D:/Programy/Qt/6.9.3/mingw_64/include/QtCore/qxpfunctional.h \
   D:/Programy/Qt/6.9.3/mingw_64/include/QtCore/qxptype_traits.h \
   D:/Programy/Qt/6.9.3/mingw_64/include/QtCore/qyieldcpu.h \
+  D:/Programy/Qt/6.9.3/mingw_64/include/QtGui/QTextCharFormat \
   D:/Programy/Qt/6.9.3/mingw_64/include/QtGui/qaction.h \
   D:/Programy/Qt/6.9.3/mingw_64/include/QtGui/qbitmap.h \
   D:/Programy/Qt/6.9.3/mingw_64/include/QtGui/qbrush.h \
@@ -302,12 +306,15 @@ D:/Dokumenty/Nauka/Studia/Zaoczne/semestr\ 2/Zaawansowane\ C++/Projekt/Bike-Rent
   D:/Programy/Qt/6.9.3/mingw_64/include/QtGui/qkeysequence.h \
   D:/Programy/Qt/6.9.3/mingw_64/include/QtGui/qpaintdevice.h \
   D:/Programy/Qt/6.9.3/mingw_64/include/QtGui/qpalette.h \
+  D:/Programy/Qt/6.9.3/mingw_64/include/QtGui/qpen.h \
   D:/Programy/Qt/6.9.3/mingw_64/include/QtGui/qpixelformat.h \
   D:/Programy/Qt/6.9.3/mingw_64/include/QtGui/qpixmap.h \
   D:/Programy/Qt/6.9.3/mingw_64/include/QtGui/qpolygon.h \
   D:/Programy/Qt/6.9.3/mingw_64/include/QtGui/qregion.h \
   D:/Programy/Qt/6.9.3/mingw_64/include/QtGui/qrgb.h \
   D:/Programy/Qt/6.9.3/mingw_64/include/QtGui/qrgba64.h \
+  D:/Programy/Qt/6.9.3/mingw_64/include/QtGui/qtextformat.h \
+  D:/Programy/Qt/6.9.3/mingw_64/include/QtGui/qtextoption.h \
   D:/Programy/Qt/6.9.3/mingw_64/include/QtGui/qtgui-config.h \
   D:/Programy/Qt/6.9.3/mingw_64/include/QtGui/qtguiexports.h \
   D:/Programy/Qt/6.9.3/mingw_64/include/QtGui/qtguiglobal.h \

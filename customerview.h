@@ -9,6 +9,7 @@
 
 #include "bikecontroller.h"
 
+ #include "reservationview.h"
 
 namespace Ui {
 class customerView;
@@ -43,9 +44,12 @@ private:
 
    customerAuthWindow* authWindow;
 
+    reservationView* reservationWindow;
+
     Customer LoggedCustomer;
 
    BikeController bikeController;
+
 
 };
 

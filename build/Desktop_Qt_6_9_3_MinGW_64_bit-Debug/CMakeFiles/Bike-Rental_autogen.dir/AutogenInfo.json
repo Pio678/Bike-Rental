@@ -517,6 +517,24 @@
 			"MU",
 			"EWIEGA46WW/moc_mainwindow.cpp",
 			null
+		],
+		[
+			"D:/Dokumenty/Nauka/Studia/Zaoczne/semestr 2/Zaawansowane C++/Projekt/Bike-Rental/reservation.h",
+			"MU",
+			"EWIEGA46WW/moc_reservation.cpp",
+			null
+		],
+		[
+			"D:/Dokumenty/Nauka/Studia/Zaoczne/semestr 2/Zaawansowane C++/Projekt/Bike-Rental/reservationcontroller.h",
+			"MU",
+			"EWIEGA46WW/moc_reservationcontroller.cpp",
+			null
+		],
+		[
+			"D:/Dokumenty/Nauka/Studia/Zaoczne/semestr 2/Zaawansowane C++/Projekt/Bike-Rental/reservationview.h",
+			"MU",
+			"EWIEGA46WW/moc_reservationview.cpp",
+			null
 		]
 	],
 	"HEADER_EXTENSIONS" : [ "h", "hh", "h++", "hm", "hpp", "hxx", "in", "txx" ],
@@ -639,6 +657,21 @@
 		],
 		[
 			"D:/Dokumenty/Nauka/Studia/Zaoczne/semestr 2/Zaawansowane C++/Projekt/Bike-Rental/mainwindow.cpp",
+			"MU",
+			null
+		],
+		[
+			"D:/Dokumenty/Nauka/Studia/Zaoczne/semestr 2/Zaawansowane C++/Projekt/Bike-Rental/reservation.cpp",
+			"MU",
+			null
+		],
+		[
+			"D:/Dokumenty/Nauka/Studia/Zaoczne/semestr 2/Zaawansowane C++/Projekt/Bike-Rental/reservationcontroller.cpp",
+			"MU",
+			null
+		],
+		[
+			"D:/Dokumenty/Nauka/Studia/Zaoczne/semestr 2/Zaawansowane C++/Projekt/Bike-Rental/reservationview.cpp",
 			"MU",
 			null
 		]

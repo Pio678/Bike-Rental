@@ -75,13 +75,13 @@
 			{
 				"command" : 4,
 				"file" : 1,
-				"line" : 76,
+				"line" : 82,
 				"parent" : 0
 			},
 			{
 				"command" : 5,
 				"file" : 1,
-				"line" : 59,
+				"line" : 65,
 				"parent" : 0
 			},
 			{
@@ -395,18 +395,21 @@
 				16,
 				19,
 				22,
-				24
+				24,
+				26,
+				28,
+				30
 			]
 		}
 	],
 	"dependencies" : 
 	[
 		{
-			"id" : "Bike-Rental_autogen_timestamp_deps::@6890427a1f51a3e7e1df"
-		},
-		{
 			"backtrace" : 0,
 			"id" : "Bike-Rental_autogen::@6890427a1f51a3e7e1df"
+		},
+		{
+			"id" : "Bike-Rental_autogen_timestamp_deps::@6890427a1f51a3e7e1df"
 		}
 	],
 	"id" : "Bike-Rental::@6890427a1f51a3e7e1df",
@@ -531,7 +534,10 @@
 				16,
 				19,
 				22,
-				24
+				24,
+				26,
+				28,
+				30
 			]
 		},
 		{
@@ -548,10 +554,14 @@
 				21,
 				23,
 				25,
-				26,
 				27,
-				28,
-				29
+				29,
+				32,
+				33,
+				34,
+				35,
+				36,
+				37
 			]
 		},
 		{
@@ -562,21 +572,22 @@
 				11,
 				14,
 				17,
-				20
+				20,
+				31
 			]
 		},
 		{
 			"name" : "",
 			"sourceIndexes" : 
 			[
-				30
+				38
 			]
 		},
 		{
 			"name" : "CMake Rules",
 			"sourceIndexes" : 
 			[
-				31
+				39
 			]
 		}
 	],
@@ -720,6 +731,44 @@
 			"sourceGroupIndex" : 0
 		},
 		{
+			"backtrace" : 4,
+			"path" : "reservation.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 4,
+			"compileGroupIndex" : 0,
+			"path" : "reservation.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 4,
+			"path" : "reservationcontroller.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 4,
+			"compileGroupIndex" : 0,
+			"path" : "reservationcontroller.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 4,
+			"path" : "reservationview.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 4,
+			"compileGroupIndex" : 0,
+			"path" : "reservationview.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 4,
+			"path" : "reservationview.ui",
+			"sourceGroupIndex" : 2
+		},
+		{
 			"backtrace" : 0,
 			"isGenerated" : true,
 			"path" : "build/Desktop_Qt_6_9_3_MinGW_64_bit-Debug/Bike-Rental_autogen/include/ui_mainwindow.h",
@@ -747,6 +796,12 @@
 			"backtrace" : 0,
 			"isGenerated" : true,
 			"path" : "build/Desktop_Qt_6_9_3_MinGW_64_bit-Debug/Bike-Rental_autogen/include/ui_customerauthwindow.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 0,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_9_3_MinGW_64_bit-Debug/Bike-Rental_autogen/include/ui_reservationview.h",
 			"sourceGroupIndex" : 1
 		},
 		{
