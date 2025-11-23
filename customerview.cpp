@@ -106,6 +106,35 @@ void  customerView::DisplayAllBikes(){
         bikesTable->setItem(row,6,new QTableWidgetItem(QString::number(currBike.getPricePerDay())));
 
 
+     //   QList<Reservation> UserBikeResList = this->resController.getResBikeUser(currBike.getFrameNr(), ui->usernameLabel->text());
+
+
+
+
+        // if(UserBikeResList.size()>0){
+
+        //      qWarning() << "heheheh";
+        //     int fullPriceToPay=0;
+
+        //     UserBikeResList.size();
+
+        //     for(int i=0; i< UserBikeResList.size(); i++){
+
+        //         if(UserBikeResList[i].getIsPaid()==false){
+        //             fullPriceToPay+=UserBikeResList[i].getPrice();
+        //         }
+        //     }
+
+        //     QLabel* fullPriceLabel = new QLabel( QString::number(fullPriceToPay) + "zł");
+        //     bikesTable->cellWidget(row ,9);
+        //     ui->bikeTable->setCellWidget(row, 8, fullPriceLabel);
+
+        //     qWarning() << QString::number(fullPriceToPay);
+
+        // }
+
+        bikesTable->cellWidget(row ,7);
+
         QPushButton *removeBtn = new QPushButton("Zarezerwuj");
 
         bikesTable->cellWidget(row ,7);
@@ -120,7 +149,6 @@ void  customerView::DisplayAllBikes(){
 
             this->reservationWindow->DisplayReservations();
             this->reservationWindow->show();
-
 
         });
 

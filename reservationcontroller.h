@@ -18,7 +18,9 @@ public:
     void removeReservation(Reservation delReservation);
 
     //zwraca rezerwacje od first day do last day.
-    QList<Reservation> getReservationByBike(QString frameNr, QDate firstDay, QDate lastDay);
+    QList<Reservation> getReservationByBike(QString frameNr);
+
+    QList<Reservation> getResBikeUser(QString frameNr, QString username);
 
 
 

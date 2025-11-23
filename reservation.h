@@ -11,7 +11,10 @@ public:
      Reservation(QString newId,
                 QString newUsername,
                 QString newFrameNr,
-                QString newDate);
+                QString newDate,
+                int newPrice,
+                bool newIsPaid
+                );
 
     // void setCustomer(Customer newCustomer);
 
@@ -33,10 +36,16 @@ public:
 
     QString getDate();
 
+    void setPrice(int newPrice);
 
-    // void setFullPrice(int newFullPrice);
+    int getPrice();
 
-    // int getFullPrice();
+    void setIsPaid(bool isPaid);
+
+    bool getIsPaid();
+
+
+
 
 private:
 
@@ -48,6 +57,8 @@ private:
 
     QString username;
     QString frameNr;
+    int price;
+    bool isPaid;
 
     QString Date;
 

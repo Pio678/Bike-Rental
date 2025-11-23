@@ -52,8 +52,8 @@ public:
         label->setGeometry(QRect(40, 30, 81, 31));
         label->setFont(font);
         bikeTable = new QTableWidget(customerView);
-        if (bikeTable->columnCount() < 9)
-            bikeTable->setColumnCount(9);
+        if (bikeTable->columnCount() < 8)
+            bikeTable->setColumnCount(8);
         QTableWidgetItem *__qtablewidgetitem = new QTableWidgetItem();
         bikeTable->setHorizontalHeaderItem(0, __qtablewidgetitem);
         QTableWidgetItem *__qtablewidgetitem1 = new QTableWidgetItem();
@@ -70,14 +70,12 @@ public:
         bikeTable->setHorizontalHeaderItem(6, __qtablewidgetitem6);
         QTableWidgetItem *__qtablewidgetitem7 = new QTableWidgetItem();
         bikeTable->setHorizontalHeaderItem(7, __qtablewidgetitem7);
-        QTableWidgetItem *__qtablewidgetitem8 = new QTableWidgetItem();
-        bikeTable->setHorizontalHeaderItem(8, __qtablewidgetitem8);
         bikeTable->setObjectName("bikeTable");
         bikeTable->setEnabled(false);
-        bikeTable->setGeometry(QRect(35, 450, 1131, 300));
+        bikeTable->setGeometry(QRect(30, 310, 1131, 300));
         AdminViewHeader = new QLabel(customerView);
         AdminViewHeader->setObjectName("AdminViewHeader");
-        AdminViewHeader->setGeometry(QRect(160, 320, 880, 101));
+        AdminViewHeader->setGeometry(QRect(155, 180, 880, 101));
         QFont font1;
         font1.setFamilies({QString::fromUtf8("Arial")});
         font1.setPointSize(48);

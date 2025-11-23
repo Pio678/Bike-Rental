@@ -50,6 +50,8 @@ private:
 
    BikeController bikeController;
 
+    reservationController resController;
+
 
 };
 

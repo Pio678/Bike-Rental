@@ -81,8 +81,8 @@
    </property>
    <property name="geometry">
     <rect>
-     <x>35</x>
-     <y>450</y>
+     <x>30</x>
+     <y>310</y>
      <width>1131</width>
      <height>300</height>
     </rect>
@@ -127,17 +127,12 @@
      <string/>
     </property>
    </column>
-   <column>
-    <property name="text">
-     <string/>
-    </property>
-   </column>
   </widget>
   <widget class="QLabel" name="AdminViewHeader">
    <property name="geometry">
     <rect>
-     <x>160</x>
-     <y>320</y>
+     <x>155</x>
+     <y>180</y>
      <width>880</width>
      <height>101</height>
     </rect>

@@ -1,24 +1,79 @@
 # ninja log v6
-8	164	7854639604949734	Bike-Rental_autogen/timestamp	3cc71b2e5a9cfcc7
-8	164	7854639604949734	D:/Dokumenty/Nauka/Studia/Zaoczne/semestr 2/Zaawansowane C++/Projekt/Bike-Rental/build/Desktop_Qt_6_9_3_MinGW_64_bit-Debug/Bike-Rental_autogen/mocs_compilation.cpp	3cc71b2e5a9cfcc7
-8	164	7854639604949734	Bike-Rental_autogen/mocs_compilation.cpp	3cc71b2e5a9cfcc7
-8	164	7854639604949734	D:/Dokumenty/Nauka/Studia/Zaoczne/semestr 2/Zaawansowane C++/Projekt/Bike-Rental/build/Desktop_Qt_6_9_3_MinGW_64_bit-Debug/Bike-Rental_autogen/timestamp	3cc71b2e5a9cfcc7
-173	6567	7854639606609770	CMakeFiles/Bike-Rental.dir/customerview.cpp.obj	ea733d2f63f0a781
-168	6236	7854639606549732	CMakeFiles/Bike-Rental.dir/adminview.cpp.obj	40997c6064d30c2b
-25	5102	7854618886168975	CMakeFiles/Bike-Rental.dir/Bike-Rental_autogen/mocs_compilation.cpp.obj	6e237210c041c70e
-29	4834	7854618886208992	CMakeFiles/Bike-Rental.dir/main.cpp.obj	5e8358900227996e
-195	6962	7854628508756076	CMakeFiles/Bike-Rental.dir/mainwindow.cpp.obj	7014622f5820d5a4
+34	187	7855303055039904	D:/Dokumenty/Nauka/Studia/Zaoczne/semestr 2/Zaawansowane C++/Projekt/Bike-Rental/build/Desktop_Qt_6_9_3_MinGW_64_bit-Debug/Bike-Rental_autogen/mocs_compilation.cpp	3cc71b2e5a9cfcc7
+34	187	7855303055039904	Bike-Rental_autogen/timestamp	3cc71b2e5a9cfcc7
+34	187	7855303055039904	Bike-Rental_autogen/mocs_compilation.cpp	3cc71b2e5a9cfcc7
+197	6698	7855303056669958	CMakeFiles/Bike-Rental.dir/customerview.cpp.obj	ea733d2f63f0a781
+190	6199	7855303056599908	CMakeFiles/Bike-Rental.dir/adminview.cpp.obj	40997c6064d30c2b
+34	187	7855303055039904	D:/Dokumenty/Nauka/Studia/Zaoczne/semestr 2/Zaawansowane C++/Projekt/Bike-Rental/build/Desktop_Qt_6_9_3_MinGW_64_bit-Debug/Bike-Rental_autogen/timestamp	3cc71b2e5a9cfcc7
+1423	12566	7855291650430543	CMakeFiles/Bike-Rental.dir/Bike-Rental_autogen/mocs_compilation.cpp.obj	6e237210c041c70e
+1440	12300	7855291650600541	CMakeFiles/Bike-Rental.dir/main.cpp.obj	5e8358900227996e
+188	6286	7855303056569907	CMakeFiles/Bike-Rental.dir/mainwindow.cpp.obj	7014622f5820d5a4
 905	2470	7850333550951298	CMakeFiles/Bike-Rental.dir/bike.cpp.obj	9071fc8056bbe733
 238	8285	7850420983265590	CMakeFiles/Bike-Rental.dir/bikecontroller.cpp.obj	ddb7e6cb760fe31
-7237	7819	7854628579176915	Bike-Rental.exe	437742c98625abc
-171	6365	7854639606579758	CMakeFiles/Bike-Rental.dir/bikeeditwindow.cpp.obj	b260f6ccdc937235
+6698	7278	7855303121675158	Bike-Rental.exe	437742c98625abc
+194	6149	7855303056629919	CMakeFiles/Bike-Rental.dir/bikeeditwindow.cpp.obj	b260f6ccdc937235
 15	33	7850333490535510	CMakeFiles/clean.additional	fcdc01dd759cb5a7
 33	43	7850333490717768	clean	76ecb9b5d4b7f6ff
-176	6222	7854639606639756	CMakeFiles/Bike-Rental.dir/customerauthwindow.cpp.obj	eb81ac4f144850ca
+200	6176	7855303056699970	CMakeFiles/Bike-Rental.dir/customerauthwindow.cpp.obj	eb81ac4f144850ca
 1922	5941	7851244559419770	CMakeFiles/Bike-Rental.dir/customer.cpp.obj	e5f5389ef11d7950
-179	6349	7854639606669765	CMakeFiles/Bike-Rental.dir/reservationview.cpp.obj	4b8f4e5b98f54134
 1472	9505	7852106856279697	CMakeFiles/Bike-Rental.dir/customercontroller.cpp.obj	f65edfd45e8baf51
-199	2141	7852826769764109	CMakeFiles/Bike-Rental.dir/reservation.cpp.obj	d89b3cf353dd6b23
-199	7940	7854479341654642	CMakeFiles/Bike-Rental.dir/reservationcontroller.cpp.obj	c595f6e024ecf9fb
+208	6266	7855303056779936	CMakeFiles/Bike-Rental.dir/reservationview.cpp.obj	4b8f4e5b98f54134
+2240	7596	7855222129603737	CMakeFiles/Bike-Rental.dir/reservation.cpp.obj	d89b3cf353dd6b23
+204	6191	7855303056739931	CMakeFiles/Bike-Rental.dir/reservationcontroller.cpp.obj	c595f6e024ecf9fb
 513	5385	7854562894412617	CMakeFiles/Bike-Rental.dir/mycalendarwidget.cpp.obj	4a53cd0fa9c55501
-28	595	7854639739157975	Bike-Rental.exe	437742c98625abc
+35	189	7855303550212519	Bike-Rental_autogen/timestamp	3cc71b2e5a9cfcc7
+35	189	7855303550212519	Bike-Rental_autogen/mocs_compilation.cpp	3cc71b2e5a9cfcc7
+35	189	7855303550212519	D:/Dokumenty/Nauka/Studia/Zaoczne/semestr 2/Zaawansowane C++/Projekt/Bike-Rental/build/Desktop_Qt_6_9_3_MinGW_64_bit-Debug/Bike-Rental_autogen/timestamp	3cc71b2e5a9cfcc7
+35	189	7855303550212519	D:/Dokumenty/Nauka/Studia/Zaoczne/semestr 2/Zaawansowane C++/Projekt/Bike-Rental/build/Desktop_Qt_6_9_3_MinGW_64_bit-Debug/Bike-Rental_autogen/mocs_compilation.cpp	3cc71b2e5a9cfcc7
+190	5825	7855303551762517	CMakeFiles/Bike-Rental.dir/mainwindow.cpp.obj	7014622f5820d5a4
+205	5925	7855303551922529	CMakeFiles/Bike-Rental.dir/reservationcontroller.cpp.obj	c595f6e024ecf9fb
+209	5950	7855303551962537	CMakeFiles/Bike-Rental.dir/reservationview.cpp.obj	4b8f4e5b98f54134
+202	5984	7855303551892572	CMakeFiles/Bike-Rental.dir/customerauthwindow.cpp.obj	eb81ac4f144850ca
+193	6033	7855303551792515	CMakeFiles/Bike-Rental.dir/adminview.cpp.obj	40997c6064d30c2b
+196	6034	7855303551832530	CMakeFiles/Bike-Rental.dir/bikeeditwindow.cpp.obj	b260f6ccdc937235
+199	6208	7855303551862518	CMakeFiles/Bike-Rental.dir/customerview.cpp.obj	ea733d2f63f0a781
+6208	6769	7855303611954511	Bike-Rental.exe	437742c98625abc
+31	183	7855306497387469	Bike-Rental_autogen/timestamp	3cc71b2e5a9cfcc7
+31	183	7855306497387469	Bike-Rental_autogen/mocs_compilation.cpp	3cc71b2e5a9cfcc7
+31	183	7855306497387469	D:/Dokumenty/Nauka/Studia/Zaoczne/semestr 2/Zaawansowane C++/Projekt/Bike-Rental/build/Desktop_Qt_6_9_3_MinGW_64_bit-Debug/Bike-Rental_autogen/timestamp	3cc71b2e5a9cfcc7
+31	183	7855306497387469	D:/Dokumenty/Nauka/Studia/Zaoczne/semestr 2/Zaawansowane C++/Projekt/Bike-Rental/build/Desktop_Qt_6_9_3_MinGW_64_bit-Debug/Bike-Rental_autogen/mocs_compilation.cpp	3cc71b2e5a9cfcc7
+186	5741	7855306498937469	CMakeFiles/Bike-Rental.dir/adminview.cpp.obj	40997c6064d30c2b
+196	5773	7855306499037483	CMakeFiles/Bike-Rental.dir/customerauthwindow.cpp.obj	eb81ac4f144850ca
+183	5898	7855306498907474	CMakeFiles/Bike-Rental.dir/mainwindow.cpp.obj	7014622f5820d5a4
+190	5960	7855306498977469	CMakeFiles/Bike-Rental.dir/bikeeditwindow.cpp.obj	b260f6ccdc937235
+200	5964	7855306499077469	CMakeFiles/Bike-Rental.dir/reservationview.cpp.obj	4b8f4e5b98f54134
+193	6120	7855306499007469	CMakeFiles/Bike-Rental.dir/customerview.cpp.obj	ea733d2f63f0a781
+6120	6696	7855306558285514	Bike-Rental.exe	437742c98625abc
+28	197	7855307011972812	Bike-Rental_autogen/timestamp	3cc71b2e5a9cfcc7
+28	197	7855307011972812	Bike-Rental_autogen/mocs_compilation.cpp	3cc71b2e5a9cfcc7
+28	197	7855307011972812	D:/Dokumenty/Nauka/Studia/Zaoczne/semestr 2/Zaawansowane C++/Projekt/Bike-Rental/build/Desktop_Qt_6_9_3_MinGW_64_bit-Debug/Bike-Rental_autogen/timestamp	3cc71b2e5a9cfcc7
+28	197	7855307011972812	D:/Dokumenty/Nauka/Studia/Zaoczne/semestr 2/Zaawansowane C++/Projekt/Bike-Rental/build/Desktop_Qt_6_9_3_MinGW_64_bit-Debug/Bike-Rental_autogen/mocs_compilation.cpp	3cc71b2e5a9cfcc7
+198	5368	7855307013662816	CMakeFiles/Bike-Rental.dir/mainwindow.cpp.obj	7014622f5820d5a4
+208	5523	7855307013772815	CMakeFiles/Bike-Rental.dir/customerauthwindow.cpp.obj	eb81ac4f144850ca
+201	5554	7855307013692823	CMakeFiles/Bike-Rental.dir/adminview.cpp.obj	40997c6064d30c2b
+203	5563	7855307013722827	CMakeFiles/Bike-Rental.dir/bikeeditwindow.cpp.obj	b260f6ccdc937235
+211	5692	7855307013792838	CMakeFiles/Bike-Rental.dir/reservationview.cpp.obj	4b8f4e5b98f54134
+206	5878	7855307013742816	CMakeFiles/Bike-Rental.dir/customerview.cpp.obj	ea733d2f63f0a781
+5878	6443	7855307070467693	Bike-Rental.exe	437742c98625abc
+40	180	7855307316676713	Bike-Rental_autogen/timestamp	3cc71b2e5a9cfcc7
+40	180	7855307316676713	Bike-Rental_autogen/mocs_compilation.cpp	3cc71b2e5a9cfcc7
+40	180	7855307316676713	D:/Dokumenty/Nauka/Studia/Zaoczne/semestr 2/Zaawansowane C++/Projekt/Bike-Rental/build/Desktop_Qt_6_9_3_MinGW_64_bit-Debug/Bike-Rental_autogen/timestamp	3cc71b2e5a9cfcc7
+40	180	7855307316676713	D:/Dokumenty/Nauka/Studia/Zaoczne/semestr 2/Zaawansowane C++/Projekt/Bike-Rental/build/Desktop_Qt_6_9_3_MinGW_64_bit-Debug/Bike-Rental_autogen/mocs_compilation.cpp	3cc71b2e5a9cfcc7
+205	5148	7855307318327673	CMakeFiles/Bike-Rental.dir/reservationcontroller.cpp.obj	c595f6e024ecf9fb
+192	5242	7855307318197655	CMakeFiles/Bike-Rental.dir/mainwindow.cpp.obj	7014622f5820d5a4
+195	5293	7855307318227659	CMakeFiles/Bike-Rental.dir/adminview.cpp.obj	40997c6064d30c2b
+198	5315	7855307318257693	CMakeFiles/Bike-Rental.dir/bikeeditwindow.cpp.obj	b260f6ccdc937235
+203	5411	7855307318307716	CMakeFiles/Bike-Rental.dir/customerauthwindow.cpp.obj	eb81ac4f144850ca
+209	5560	7855307318367697	CMakeFiles/Bike-Rental.dir/reservationview.cpp.obj	4b8f4e5b98f54134
+200	5700	7855307318277668	CMakeFiles/Bike-Rental.dir/customerview.cpp.obj	ea733d2f63f0a781
+31	187	7855307528387241	Bike-Rental_autogen/timestamp	3cc71b2e5a9cfcc7
+31	187	7855307528387241	Bike-Rental_autogen/mocs_compilation.cpp	3cc71b2e5a9cfcc7
+31	187	7855307528387241	D:/Dokumenty/Nauka/Studia/Zaoczne/semestr 2/Zaawansowane C++/Projekt/Bike-Rental/build/Desktop_Qt_6_9_3_MinGW_64_bit-Debug/Bike-Rental_autogen/timestamp	3cc71b2e5a9cfcc7
+31	187	7855307528387241	D:/Dokumenty/Nauka/Studia/Zaoczne/semestr 2/Zaawansowane C++/Projekt/Bike-Rental/build/Desktop_Qt_6_9_3_MinGW_64_bit-Debug/Bike-Rental_autogen/mocs_compilation.cpp	3cc71b2e5a9cfcc7
+191	5867	7855307529986785	CMakeFiles/Bike-Rental.dir/adminview.cpp.obj	40997c6064d30c2b
+201	5916	7855307530086821	CMakeFiles/Bike-Rental.dir/customerauthwindow.cpp.obj	eb81ac4f144850ca
+188	6047	7855307529956940	CMakeFiles/Bike-Rental.dir/mainwindow.cpp.obj	7014622f5820d5a4
+194	6083	7855307530016782	CMakeFiles/Bike-Rental.dir/bikeeditwindow.cpp.obj	b260f6ccdc937235
+205	6114	7855307530126827	CMakeFiles/Bike-Rental.dir/reservationview.cpp.obj	4b8f4e5b98f54134
+197	6474	7855307530046791	CMakeFiles/Bike-Rental.dir/customerview.cpp.obj	ea733d2f63f0a781
+6474	7039	7855307592814873	Bike-Rental.exe	437742c98625abc

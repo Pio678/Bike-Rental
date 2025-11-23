@@ -102,7 +102,9 @@ void reservationView::on_reservationCalendar_selectionChanged()
         if(isNewReservation==true){
             QString id = QUuid::createUuid().toString() ;
 
-            Reservation newReservation(id,username, frameNr,selectedDateStr);
+            int price = this->bike.getPricePerDay();
+
+            Reservation newReservation(id,username, frameNr,selectedDateStr,price , false );
 
             this->addReservationList.append(newReservation);
 
@@ -133,7 +135,7 @@ void reservationView::on_reservationCalendar_selectionChanged()
         if(isNewReservation==false){
             QString id = QUuid::createUuid().toString() ;
 
-            Reservation removeReservation(id,username, frameNr,selectedDateStr);
+            Reservation removeReservation(id,username, frameNr,selectedDateStr,0,false );
 
             this->deleteReservationList.append(removeReservation);
 
@@ -172,7 +174,7 @@ void reservationView::DisplayReservations()
 
     QString frameNr = bike.getFrameNr();
 
-    QList<Reservation> DBReservationList = this->reservController->getReservationByBike(frameNr,today,todayNextMonth);
+    QList<Reservation> DBReservationList = this->reservController->getReservationByBike(frameNr);
 
 
     for(QDate i = today ;i<=todayNextMonth; i=i.addDays(1)){
@@ -192,12 +194,9 @@ void reservationView::DisplayReservations()
 
         QDate reservationDate = QDate::fromString(dateStr, "yyyy-MM-dd");
 
-
-
         QString reservationUsername = currReservation.getUsername();
 
         if(reservationUsername == this->customer.getUsername()){
-
 
 
              ui->reservationCalendar->setDateTextFormat(reservationDate,this->reserved);
@@ -259,7 +258,7 @@ void reservationView::setSelectCellColor(QString colorStr){
 
     ui->reservationCalendar->setStyleSheet(
         "QCalendarWidget QAbstractItemView {"
-     //  + backgroudStr +";"
+
         "    selection-background-color: "+colorStr +";"
         "    color: black;"
         "    selection-color: black;"
